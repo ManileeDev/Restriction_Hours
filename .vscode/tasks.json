@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Java",
+            "type": "shell",
+            "command": "javac Main.java",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Java",
+            "type": "shell",
+            "command": "java Main",
+            "group": "test",
+            "problemMatcher": []
+        }
+    ]
+}
